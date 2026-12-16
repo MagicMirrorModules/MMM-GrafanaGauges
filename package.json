@@ -2,29 +2,19 @@
   "name": "mmm-grafanagauges",
   "version": "1.3.0",
   "description": "Grafana Gauges module for MagicMirror².",
-  "keywords": [
-    "MagicMirror",
-    "grafana",
-    "gauges"
-  ],
-  "type": "commonjs",
-  "homepage": "https://github.com/MagicMirrorModules/MMM-GrafanaGauges#readme",
-  "bugs": {
-    "url": "https://github.com/MagicMirrorModules/MMM-GrafanaGauges/issues"
-  },
-  "repository": {
-    "type": "git",
-    "url": "https://github.com/MagicMirrorModules/MMM-GrafanaGauges"
-  },
   "license": "MIT",
+  "repository": "github:MagicMirrorModules/MMM-GrafanaGauges",
+  "homepage": "https://github.com/MagicMirrorModules/MMM-GrafanaGauges#readme",
+  "bugs": "https://github.com/MagicMirrorModules/MMM-GrafanaGauges/issues",
   "author": "Robert Hoffmann",
   "contributors": [
-    {
-      "name": "Contributors to MagicMirrorModules/MMM-GrafanaGauges",
-      "url": "https://github.com/MagicMirrorModules/MMM-GrafanaGauges/graphs/contributors"
-    }
+    "Contributors to MagicMirrorModules/MMM-GrafanaGauges (https://github.com/MagicMirrorModules/MMM-GrafanaGauges/graphs/contributors)"
   ],
-  "main": "MMM-GrafanaGauges.js",
+  "type": "commonjs",
+  "main": "./MMM-GrafanaGauges.js",
+  "engines": {
+    "node": ">=22"
+  },
   "scripts": {
     "demo": "cd ../../ && MM_CONFIG_FILE=modules/MMM-GrafanaGauges/demo.config.js node --run start:dev",
     "grafana:start": "./scripts/start-grafana-test.sh",
@@ -37,6 +27,16 @@
     "release": "commit-and-tag-version --config ./changelog.config.js",
     "test": "node --run lint && node --run test:unit"
   },
+  "files": [
+    "MMM-GrafanaGauges.js",
+    "config.schema.json",
+    "MMM-GrafanaGauges.css"
+  ],
+  "keywords": [
+    "magicmirror",
+    "grafana",
+    "gauges"
+  ],
   "devDependencies": {
     "commit-and-tag-version": "^13.6.0",
     "jsdom": "^31.3.0",

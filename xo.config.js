@@ -14,6 +14,14 @@ module.exports = [
 		},
 	},
 	{
+		files: ['package.json'],
+		rules: {
+			// MagicMirror loads config and module files via CommonJS
+			'package-json/prefer-type-module': 'off',
+			'package-json/prefer-exports': 'off',
+		},
+	},
+	{
 		files: ['changelog.config.js', 'demo.config.js', 'xo.config.js'],
 		rules: {
 			'unicorn/prefer-module': 'off',
