@@ -38,8 +38,8 @@
     "test": "node --run lint && node --run test:unit"
   },
   "devDependencies": {
-    "commit-and-tag-version": "^13.1.2",
-    "jsdom": "^30.0.1",
-    "xo": "^4.0.0"
+    "commit-and-tag-version": "^13.6.0",
+    "jsdom": "^31.3.0",
+    "xo": "^5.0.1"
   }
 }
