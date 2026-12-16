@@ -1,6 +1,6 @@
 {
   "name": "mmm-grafanagauges",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "description": "Grafana Gauges module for MagicMirror².",
   "license": "MIT",
   "repository": "github:MagicMirrorModules/MMM-GrafanaGauges",

@@ -2,6 +2,26 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [1.4.0](https://github.com/MagicMirrorModules/MMM-GrafanaGauges/compare/v1.3.0...v1.4.0) (2026-12-16)
+
+### Added
+
+* **config:** add module config schema ([a014621](https://github.com/MagicMirrorModules/MMM-GrafanaGauges/commit/a014621751d9796c049923ccfc6883464ae44716))
+
+### Fixed
+
+* correct npm script commands in automated tests workflow ([3e0f22a](https://github.com/MagicMirrorModules/MMM-GrafanaGauges/commit/3e0f22a7fb5ddc028654d557c22f29f9c2eea08c))
+
+### Chores
+
+* **deps-dev:** bump commit-and-tag-version from 12.7.3 to 13.1.2 ([14b1f5c](https://github.com/MagicMirrorModules/MMM-GrafanaGauges/commit/14b1f5ce95be0977d851e0af94adbf50b9390393))
+* **deps-dev:** bump jsdom from 29.1.1 to 30.0.1 ([78ec367](https://github.com/MagicMirrorModules/MMM-GrafanaGauges/commit/78ec3673dff67c13b30c943c9f0d67977b25ebb9))
+* **deps-dev:** bump xo from 3.0.2 to 4.0.0 ([19520af](https://github.com/MagicMirrorModules/MMM-GrafanaGauges/commit/19520af25bea667fee15772188cf4ba15face7cf))
+* **deps:** bump actions/setup-node from 6 to 7 ([43b9a05](https://github.com/MagicMirrorModules/MMM-GrafanaGauges/commit/43b9a05aa53293167c99422f7f75dc9a683b725b))
+* solve new linter issues ([9f3d6ea](https://github.com/MagicMirrorModules/MMM-GrafanaGauges/commit/9f3d6ea064f58d9bc622aa4cdc8b481c218ef942))
+* update devDependencies ([3a12a18](https://github.com/MagicMirrorModules/MMM-GrafanaGauges/commit/3a12a1842ebc8b02b8c0818407107f6cb605b820))
+* update test commands to use node --run syntax ([abf538a](https://github.com/MagicMirrorModules/MMM-GrafanaGauges/commit/abf538ac40202e05a5941e07f046b33935d250b8))
+
 ## [1.3.0](https://github.com/MagicMirrorModules/MMM-GrafanaGauges/compare/v1.2.0...v1.3.0) (2026-07-05)
 
 
